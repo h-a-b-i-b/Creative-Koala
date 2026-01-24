@@ -46,3 +46,5 @@ $RECYCLE.BIN/
 **/__pycache__/
 **/.venv/
 **/venv/
+force-app/main/default/classes/*.apex
+*.soql
